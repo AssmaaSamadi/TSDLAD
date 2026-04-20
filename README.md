@@ -1,2 +1,2 @@
 # TSDLAD
-The complete code and scripts of TimesNet have been included in:
+The complete code and scripts of DL DO have been included in:
